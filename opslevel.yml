@@ -1,0 +1,4 @@
+version: 1
+service:
+  name: My Test Component
+  description: Created from opslevel.yml to test the create flow
